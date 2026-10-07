@@ -46,6 +46,7 @@ Simply upload the HTML file to any web server.
 3. **Footer** - Contact links (GitHub, LinkedIn, Email)
 
 ### Current Projects Featured
+- Legal RAG Toolkit (Claude, MCP, Python, PostgreSQL)
 - TBK Rental Law Assistant (Python, FastAPI, RAG)
 - CMK Checklist (React Native, TypeScript) 
 - Jewelry Inventory (React, Firebase, TypeScript)
